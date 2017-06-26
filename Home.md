@@ -1,0 +1,3 @@
+# Welcome to the PhoneyPot wiki!
+
+This is a prototype project that is focused on leveraging the wide array of sensors available on a mobile device to defend against surveillance, instead of just contributing to it. We see a smartphone as a mobile computing platform, capable of being transformed into an on-the-go personal area surveillance device. The goal of this is to provide low-cost, portable, networked and battery-powered physical intrusion detection.
