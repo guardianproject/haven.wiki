@@ -8,4 +8,4 @@ This is a prototype project that is focused on leveraging the wide array of sens
 * Open issues here on UX ideas: https://github.com/guardianproject/phoneypot/issues/37
 
 # Use Cases, User Stories, Personas
-* Initial ideas here
+* Current set of [Use Cases](https://github.com/guardianproject/phoneypot/wiki/Use-Cases)
