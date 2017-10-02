@@ -4,4 +4,8 @@ This is a prototype project that is focused on leveraging the wide array of sens
 
 # Usability and Testing
 
-Notes here from the [August 2017 usability testing feedback](https://github.com/guardianproject/phoneypot/wiki/Usability-Testing-Feedback-from-August-2017)
+* Notes here from the [August 2017 usability testing feedback](https://github.com/guardianproject/phoneypot/wiki/Usability-Testing-Feedback-from-August-2017)
+* Open issues here on UX ideas: https://github.com/guardianproject/phoneypot/issues/37
+
+# Use Cases, User Stories, Personas
+* Initial ideas here
